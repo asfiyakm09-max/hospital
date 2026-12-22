@@ -1,0 +1,220 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f0f7fa;
+    color: #263746;
+}
+
+header {
+    background: #087f8c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffdf70;
+}
+
+section {
+    padding: 45px 8%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #087f8c;
+}
+
+.hero {
+    text-align: center;
+    background: #d9f3f5;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+}
+
+.hero p {
+    margin: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #087f8c;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.doctor-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.doctor-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.doctor-card h3 {
+    color: #087f8c;
+    margin: 12px 0;
+}
+
+.doctor-card p {
+    margin: 8px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background: #087f8c;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-top: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #05616b;
+}
+
+form button {
+    width: 100%;
+}
+
+#confirmation {
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.success {
+    color: green;
+    background: #e4f8e9;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.search-box {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+}
+
+.search-box button {
+    margin-top: 7px;
+}
+
+.appointment-card {
+    background: white;
+    max-width: 600px;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #0001;
+    line-height: 1.9;
+}
+
+.appointment-card button {
+    margin-right: 8px;
+}
+
+.cancel {
+    background: #dc3545;
+}
+
+.cancel:hover {
+    background: #a71d2a;
+}
+
+.status {
+    color: green;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    background: #087f8c;
+    color: white;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+@media(max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        padding: 30px 5%;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+}
