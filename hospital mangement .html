@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Hospital Appointment System</title>
+    <link rel="stylesheet" href="hospital mangement .css">
+</head>
+<body>
+
+<header>
+    <h1>🏥 HealthCare Hospital</h1>
+    <p>Online Doctor Appointment System</p>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#booking">Book Appointment</a>
+        <a href="#appointments">My Appointments</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Your Health, Our Priority</h2>
+    <p>Book your doctor appointment online easily.</p>
+    <a href="#booking" class="btn">Book Now</a>
+</section>
+
+<section id="doctors">
+    <h2>Available Doctors</h2>
+
+    <div class="doctor-container" id="doctorList"></div>
+</section>
+
+<section id="booking">
+    <h2>Book an Appointment</h2>
+
+    <form id="bookingForm">
+
+        <label>Patient Name</label>
+        <input type="text" id="patientName"
+               placeholder="Enter your name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="phone"
+               placeholder="10-digit mobile number"
+               pattern="[0-9]{10}" required>
+
+        <label>Select Doctor</label>
+        <select id="doctor" required>
+            <option value="">Select Doctor</option>
+        </select>
+
+        <label>Appointment Date</label>
+        <input type="date" id="date" required>
+
+        <label>Appointment Time</label>
+        <select id="time" required>
+            <option value="">Select Time</option>
+            <option>09:00 AM</option>
+            <option>10:00 AM</option>
+            <option>11:00 AM</option>
+            <option>12:00 PM</option>
+            <option>02:00 PM</option>
+            <option>03:00 PM</option>
+            <option>04:00 PM</option>
+        </select>
+
+        <button type="submit">Book Appointment</button>
+
+    </form>
+
+    <div id="confirmation"></div>
+</section>
+
+<section id="appointments">
+    <h2>My Appointments</h2>
+
+    <div class="search-box">
+        <input type="text" id="searchID"
+               placeholder="Enter Appointment ID">
+        <button type="button" id="searchBtn">Search</button>
+    </div>
+
+    <div id="appointmentList"></div>
+</section>
+
+<footer>
+    <p>© 2026 HealthCare Hospital | Online Appointment System</p>
+    <p>Contact: 9876543210</p>
+</footer>
+
+<script src="hospital mangement .js"></script>
+
+</body>
+</html>
